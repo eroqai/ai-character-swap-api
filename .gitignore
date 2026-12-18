@@ -1,0 +1,15 @@
+# Files the examples write (clips, frames, imported links)
+*.mp4
+*.mov
+*.webm
+*.jpg
+*.png
+# The README's images are kept
+!assets/*
+
+# Never commit a key
+.env
+
+node_modules/
+__pycache__/
+.venv/

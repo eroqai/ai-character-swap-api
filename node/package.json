@@ -1,0 +1,14 @@
+{
+  "name": "ai-character-swap-api-examples",
+  "private": true,
+  "description": "Replace the people in a video with your characters through the eroq API (https://eroq.ai/docs/video-edits) with Node's built-in fetch. No dependencies; ffmpeg to cut and convert the clip.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "replace": "node replace.mjs",
+    "check": "node --check replace.mjs"
+  }
+}
